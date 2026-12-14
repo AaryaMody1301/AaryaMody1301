@@ -1,6 +1,6 @@
 <a href="https://aaryamody.app/"><img src="./assets/data-engineering.svg" alt="Aarya Linesh Mody — Data Engineering and Analytics" width="100%"></a>
 
-**[Portfolio](https://aaryamody.app/) · [Résumé](https://aaryamody.app/assets/docs/AaryaMody_Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/aarya-mody/) · [Email](mailto:aaryamody5@gmail.com)**
+**[Portfolio](https://aaryamody.app/) · [View résumé](https://github.com/AaryaMody1301/AaryaMody1301/blob/main/Aarya_Mody_Resume.pdf) · [Download PDF](https://github.com/AaryaMody1301/AaryaMody1301/raw/refs/heads/main/Aarya_Mody_Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/aarya-mody/) · [Email](mailto:aaryamody5@gmail.com)**
 
 I'm **Aarya**, a Data Analyst I at **Brentwood Industries** in India. I use SQL and PySpark to bring ERP data into Databricks and reconcile it with Power BI reports.
 
