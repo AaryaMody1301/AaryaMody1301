@@ -1,66 +1,56 @@
-<p align="center">
-  <img src="./assets/github-profile-banner.jpg" alt="Aarya Linesh Mody — Data Analyst · Data Engineer" width="100%" />
-</p>
+<a href="https://aaryamody.app/"><img src="./assets/data-engineering.svg" alt="Aarya Linesh Mody — Data Engineering and Analytics" width="100%"></a>
 
-# Aarya Linesh Mody
+**[Portfolio](https://aaryamody.app/) · [Résumé](https://aaryamody.app/assets/docs/AaryaMody_Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/aarya-mody/) · [Email](mailto:aaryamody5@gmail.com)**
 
-**Data Engineering · Analytics · Applied AI · Software Engineering**
+I'm **Aarya**, a Data Analyst I at **Brentwood Industries** in India. I use SQL and PySpark to bring ERP data into Databricks and reconcile it with Power BI reports.
 
-I build data-intensive and AI-powered systems with an emphasis on reliable pipelines, explicit contracts, reproducible evaluation, secure defaults, and end-to-end verification. My work spans analytics engineering, machine learning, full-stack applications, developer tooling, and agent-assisted workflows.
+One question I keep coming back to is *what can go wrong even when the totals match?* An order can get replaced, a join can duplicate rows, or a new data source can change which countries cross a reporting threshold. My projects explore how to catch those changes.
 
-## Current focus
+## Selected projects
 
-- Data engineering, analytics engineering, and reliable data products
-- Applied AI and bounded agent-assisted workflows
-- Reproducible machine learning evaluation and forecasting
-- Full-stack engineering with Python and TypeScript
-- CI/CD, security, testing, observability, and release hardening
-
-## Featured projects
-
-| Project | What it demonstrates |
+| Project | What you can inspect |
 | --- | --- |
-| **[DriftDoctor](https://github.com/AaryaMody1301/DriftDoctor)** | Selective-agent workflow for diagnosing and safely repairing dbt contract drift. Combines deterministic repair skills, bounded model use, external verification, human escalation, and reproducible benchmark evidence. The published synthetic benchmark reaches **12/12 verified repairs** on its frozen primary suite. |
-| **[StockPulse](https://github.com/AaryaMody1301/StockPulse)** | Evidence-first investment research application built with Next.js, PostgreSQL/Prisma, SEC EDGAR/XBRL ingestion, deterministic change detection, provider fallbacks, background workers, and optional citation-grounded AI analysis. |
-| **[Sales Forecasting](https://github.com/AaryaMody1301/Sales-Forcasting-Using-Time-Series-Analysis)** | Leakage-aware forecasting package with explicit dataset contracts, expanding-window backtesting, baseline comparison, reproducible artifacts, checksum verification, CLI workflows, and a manifest-backed dashboard. **[v1.0.1](https://github.com/AaryaMody1301/Sales-Forcasting-Using-Time-Series-Analysis/releases/tag/v1.0.1)**. |
-| **[DeepTrail](https://github.com/AaryaMody1301/deeptrail-webmcp)** | WebMCP-native, local-first research workspace where humans and browser agents share inspectable evidence, claims, counterarguments, confidence changes, and decisions. Includes validated tool contracts, deterministic research-debt scoring, IndexedDB persistence, and CI. **[Live demo](https://deeptrail-webmcp.netlify.app/judge)**. |
-| **[ContextHalo](https://github.com/AaryaMody1301/ContextHalo)** | Open-source Windows AI desktop assistant combining screen context, system audio, microphone input, Gemini, Groq, and optional local AI. Includes encrypted credential storage, Electron hardening, automated validation, and portable Windows releases. |
+| [DriftDoctor](https://github.com/AaryaMody1301/DriftDoctor) | Diagnoses broken dbt contracts and checks each proposed repair. All 12 cases in the synthetic benchmark passed using deterministic rules. [Walk through a repair](https://aaryamody.app/projects/driftdoctor/#demo) |
+| [StockPulse](https://github.com/AaryaMody1301/StockPulse) | Traces a change in a financial metric back to the SEC filing and reporting period behind it. [Explore sample data](https://aaryamody.app/projects/stockpulse/#demo) |
+| [PostgreSQL Analytics Engineering](https://github.com/AaryaMody1301/PostgreSQL-Analytics-Engineering) | Tests indexing strategies on job postings. One benchmark query fell from 19.198 ms to 0.105 ms. Another improved by just 0.9%. [Compare query plans](https://github.com/AaryaMody1301/PostgreSQL-Analytics-Engineering/blob/HEAD/performance/BENCHMARK_RESULTS.md) |
+| [Prooflane](https://github.com/AaryaMody1301/Prooflane) | Checks a CSV against the original records before a buyer approves it for PayPal sandbox checkout. [Watch the demo](https://youtu.be/OgW8BQ-HbLY) |
+| [SourceRehearsal](https://github.com/AaryaMody1301/SourceRehearsal) | Compares population datasets before a source switch and flags changes to growth rates, rankings and reporting thresholds. Try the synthetic **Threshold flip** example. |
+| [Sales Forecasting](https://github.com/AaryaMody1301/Sales-Forecasting) | Compares forecasts for weekly vehicle prices. ARIMA had the lowest RMSE and ETS the lowest MAE across two holdout folds. [Switch metrics](https://aaryamody.app/projects/sales-forecasting/#demo) |
 
-## More data & ML work
+## Experience
 
-- **[SQL Practice Project](https://github.com/AaryaMody1301/SQL_Practice_Project)** — PostgreSQL analysis exercises built around analyst-style business questions, reusable SQL patterns, and query reasoning.
-- **[Sentiment Analysis for Product Reviews](https://github.com/AaryaMody1301/Sentiment-Analysis-for-Product-Reviews)** — Streamlit NLP workflow for preprocessing, model training, large-file processing, evaluation, and batch prediction.
-- **[Video Game Sales Dashboard](https://github.com/AaryaMody1301/Video-Game-Sales-Dashboard)** — Python analytics/dashboard project for exploring regional, platform, genre, publisher, and time-based video-game sales patterns.
-- **[Face Detection Attendance System](https://github.com/AaryaMody1301/Face_Detection_Attendance_System)** — Python/OpenCV attendance application with face registration, recognition, reporting, and a desktop UI.
+**Brentwood Industries · Data Analyst I · Feb 2026 – present**  
+I build incremental loads, handle duplicate records and schema changes, and check that rerunning a pipeline preserves the results. I also reconcile Power BI measures with the underlying lakehouse tables.
 
-## Core stack
+**Integrated IT Solutions · Data Analyst · Apr 2023 – Dec 2025**  
+I automated recurring reports with Python and SQL, combined ERP and CRM data, and built forecasting workflows and Power BI dashboards. I joined as a Data Analyst Intern in April 2022.
 
-**Languages**  
-`Python` · `SQL` · `TypeScript` · `JavaScript`
+## Tools I use
 
-**Data & Analytics Engineering**  
-`PostgreSQL` · `dbt` · `DuckDB` · `Prisma` · `pandas` · `Data Contracts` · `Data Quality` · `Time Series`
+- **Data engineering** — SQL, Python, PySpark, Azure Databricks, Delta Lake, Unity Catalog, CDC and dimensional modeling
+- **Analytics** — Power BI, DAX, Power Query, pandas, Microsoft Fabric and Fivetran
+- **Personal projects** — PostgreSQL, dbt, DuckDB, Streamlit, scikit-learn, TypeScript and GitHub Actions
 
-**ML & Applied AI**  
-`scikit-learn` · `XGBoost` · `Prophet` · `TensorFlow` · `OpenCV` · `NLP` · `LLM/Agent Workflows`
+<details>
+<summary><strong>Hackathons and other projects</strong></summary>
 
-**Applications & Engineering**  
-`Next.js` · `React` · `Streamlit` · `Electron` · `Zod` · `REST APIs` · `GitHub Actions` · `CI/CD`
+- **PayPal AI** · [Prooflane](https://github.com/AaryaMody1301/Prooflane) checks data deliveries before payment.
+- **SerpApi India** · [SourceRehearsal](https://github.com/AaryaMody1301/SourceRehearsal) tests a replacement data source.
+- **GitLab Life After Code** · [The Last Release](https://github.com/AaryaMody1301/The-Last-Release) keeps notes usable after a service shuts down.
+- **Build with Gemini** · [FlexSetu](https://github.com/AaryaMody1301/FlexSetu) helps teams compare supply chain recovery options by voice.
+- **Atlassian Codegeist** · [LotLatch](https://github.com/AaryaMody1301/LotLatch) tracks temporary manufacturing allowances in Jira.
 
-## Engineering principles
+**More analytics** · [Game sales dashboard](https://aaryamody.app/projects/video-game-sales-dashboard/#demo) · [Product reviews](https://github.com/AaryaMody1301/Product-Review-Intelligence) · [Movie recommendations](https://github.com/AaryaMody1301/Movie-Recommendation-System)
 
-- Prefer reproducible evidence over unsupported performance claims
-- Compare complex approaches against simple baselines
-- Treat schemas, data contracts, and validation as first-class interfaces
-- Test real execution paths, failure modes, and recovery behavior
-- Keep consequential AI actions bounded, inspectable, and reviewable
-- Treat security, privacy, and operational reliability as product requirements
-- Keep documentation aligned with the implementation
+**Software and AI** · [ContextHalo](https://github.com/AaryaMody1301/ContextHalo) · [DeepTrail](https://github.com/AaryaMody1301/deeptrail-webmcp) · [CompatForge](https://github.com/AaryaMody1301/CompatForge) · [OriginKeep](https://github.com/AaryaMody1301/OriginKeep) · [Face attendance](https://github.com/AaryaMody1301/Face-Attendance-System)
 
-## Connect
+</details>
 
-- **LinkedIn:** [linkedin.com/in/aarya-mody](https://linkedin.com/in/aarya-mody)
-- **Email:** [aaryamody5@gmail.com](mailto:aaryamody5@gmail.com)
-- **GitHub:** [@AaryaMody1301](https://github.com/AaryaMody1301)
+<details>
+<summary><strong>Selected coursework</strong></summary>
 
-Interested in opportunities across **data engineering, analytics, ML/AI, and software engineering**.
+LinkedIn Learning · Regression Analysis Fundamentals (2026), ETL in Python and SQL (2025), Data Visualization for Data Analysts and Analytics (2025).
+
+[Education and professional development](https://aaryamody.app/#about)
+
+</details>
