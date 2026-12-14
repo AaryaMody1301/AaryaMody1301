@@ -6,6 +6,9 @@ I'm **Aarya**, a Data Analyst I at **Brentwood Industries** in India. I use SQL 
 
 One question I keep coming back to is *what can go wrong even when the totals match?* An order can get replaced, a join can duplicate rows, or a new data source can change which countries cross a reporting threshold. My projects explore how to catch those changes.
 
+**[Lakehouse360](https://github.com/AaryaMody1301/Lakehouse360)** · [View the dashboard](https://github.com/AaryaMody1301/Lakehouse360/blob/main/dashboard.svg)  
+In this synthetic ERP example, two reports agree on $205 in revenue. A check by order ID catches the swap. Six local tests cover the SQL model and Python loader. The Databricks adapter still needs a workspace run.
+
 ## Selected projects
 
 | Project | What you can inspect |
